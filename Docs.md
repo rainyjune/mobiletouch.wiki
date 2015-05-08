@@ -10,5 +10,6 @@ Note:
       
 Resources
   1. Pointer and gesture events in Internet Explorer 10 (http://msdn.microsoft.com/en-us/library/ie/hh673557(v=vs.85).aspx)
-  2. Pointer events updates (https://msdn.microsoft.com/en-us/library/ie/dn304886%28v=vs.85%29.aspx)
-  3. https://github.com/Tyriar/touchtap-event.js
+  2. MSDN Pointer Events (https://msdn.microsoft.com/en-us/library/dn433244%28v=vs.85%29.aspx)
+  3. Pointer events updates (https://msdn.microsoft.com/en-us/library/ie/dn304886%28v=vs.85%29.aspx)
+  4. https://github.com/Tyriar/touchtap-event.js
