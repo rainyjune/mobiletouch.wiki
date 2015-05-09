@@ -6,4 +6,4 @@ Note that this property is not supported in all modern browsers, supported in IE
 
 Links:
   1. http://caniuse.com/#feat=css-touch-action
-  2. MSDN touch-action property https://msdn.microsoft.com/en-us/library/hh772044%28v=vs.85%29.aspx
+  2. [MSDN touch-action property](https://msdn.microsoft.com/en-us/library/hh772044(v=vs.85).aspx)
