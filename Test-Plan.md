@@ -1,4 +1,12 @@
-I write this article as a test plan for this project. All the test cases must be passed before a new version is published to the public.
+I write this article as a test plan for this project. All the test cases must be passed before a new version is published to the public. 
+
+Guarantee List:
+* Android 2.3+
+* iOS 8
+* Windows Phone 8.1
+* IE 9+
+* Chrome
+* Firefox
 
 ### Case 1: Recognize the correct touch type
 
