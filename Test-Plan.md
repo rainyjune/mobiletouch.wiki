@@ -22,3 +22,42 @@ The swipeStart string was found in the div#debug.
 
 We can see movedPageX and movedPageY values in the div#debug.
 
+### Case 4: The swipeLeft event is triggered as expected
+1. Put a finger on the screen.
+2. Move the finger to the left of the screen.
+3. Lift up your finger.
+4. Look at the debug area.
+
+**Expected Result:**
+
+The swipeLeft string was found in the div#debug.
+
+### Case 5: The swipeRight event is triggered as expected
+1. Put a finger on the screen.
+2. Move the finger to the right of the screen.
+3. Lift up your finger.
+4. Look at the debug area.
+
+**Expected Result:**
+
+The swipeRight string was found in the div#debug.
+
+### Case 6: The swipeUp event is triggered as expected
+1. Put a finger on the screen.
+2. Move the finger to the top of the screen.
+3. Lift up your finger.
+4. Look at the debug area.
+
+**Expected Result:**
+
+The swipeUp string was found in the div#debug.
+
+### Case 7: The swipeDown event is triggered as expected
+1. Put a finger on the screen.
+2. Move the finger to the bottom of the screen.
+3. Lift up your finger.
+4. Look at the debug area.
+
+**Expected Result:**
+
+The swipeDown string was found in the div#debug.
