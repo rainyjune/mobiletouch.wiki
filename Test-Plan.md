@@ -71,3 +71,13 @@ The swipeUp string was found in the div#debug.
 **Expected Result:**
 
 The swipeDown string was found in the div#debug.
+
+### Case 9: The swipeCancel event is triggered as expected
+1. Put a finger on the screen.
+2. Move the finger for a short distance.
+3. Lift up your finger.
+4. Look at the debug area.
+
+**Expected Result:**
+
+The swipeCancel string was found in the div#debug.
