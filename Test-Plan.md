@@ -1,0 +1,24 @@
+I write this article as a test plan for this project. All the test cases must be passed before a new version is published to the public.
+
+### Case 1: Recognize the correct touch type
+
+In order to get a better performance, we use different touch API provided by browser vendors for different platforms. It's important to make sure the correct API is used in a specific device.
+
+
+### Case 2: The swipeStart event is triggered as expected
+1. Put a finger on the screen.
+2. Look at the debug area.
+
+**Expected Result:**
+
+The swipeStart string was found in the div#debug.
+
+### Case 3: The swipeProgress event is triggered as expected
+1. Put a finger on the screen.
+2. Move the finger on the screen.
+3. Look at the debug area.
+
+**Expected Result:**
+
+We can see movedPageX and movedPageY values in the div#debug.
+
