@@ -13,3 +13,4 @@ Resources
   2. MSDN Pointer Events (https://msdn.microsoft.com/en-us/library/dn433244%28v=vs.85%29.aspx)
   3. Pointer events updates (https://msdn.microsoft.com/en-us/library/ie/dn304886%28v=vs.85%29.aspx)
   4. https://github.com/Tyriar/touchtap-event.js
+  5. MSDN Pointer events updates https://msdn.microsoft.com/library/dn304886(v=vs.85).aspx
