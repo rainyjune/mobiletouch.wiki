@@ -80,8 +80,6 @@ The swipeUp string was found in the div#debug.
 
 The swipeDown string was found in the div#debug.
 
-Links:
-http://www.w3.org/2010/webevents/wiki/TEv1ImplReport
 
 ### Case 9: The swipeCancel event is triggered as expected
 1. Put a finger on the screen.
@@ -92,3 +90,7 @@ http://www.w3.org/2010/webevents/wiki/TEv1ImplReport
 **Expected Result:**
 
 The swipeCancel string was found in the div#debug.
+
+
+Links:
+http://www.w3.org/2010/webevents/wiki/TEv1ImplReport
