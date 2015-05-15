@@ -18,3 +18,4 @@ Resources
   4. https://github.com/Tyriar/touchtap-event.js
   5. MSDN Pointer events updates https://msdn.microsoft.com/library/dn304886(v=vs.85).aspx
   6. Can I Use .. http://caniuse.com/#feat=touch
+  7. http://www.quirksmode.org/mobile/tableTouch.html
