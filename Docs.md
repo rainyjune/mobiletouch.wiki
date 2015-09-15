@@ -10,6 +10,11 @@ Note:
 
   3. Android 2.3 and below does not detect multiple touches.
      See: https://code.google.com/p/android/issues/detail?id=11909
+
+  4. WebView touchevents are not fired propperly if e.preventDefault() is not used on touchstart and touchmove ()
+    See: https://code.google.com/p/android/issues/detail?id=19827
+    The solution: We put event.preventDefault() in the touchstart callback function if the OS is Android 4.0 or Android 4.4.
+
       
 Resources
   1. Pointer and gesture events in Internet Explorer 10 (http://msdn.microsoft.com/en-us/library/ie/hh673557(v=vs.85).aspx)
